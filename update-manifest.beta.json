@@ -1,19 +1,19 @@
 {
-  "version": "0.14.0",
+  "version": "0.15.0",
   "minimumVersion": "0.9.0",
   "type": "patch",
   "url": "",
   "sha256": "",
-  "notes": "Facturia 0.14.0 : journal des modifications utilisateurs sans copie des documents, suivi de creation et derniere modification, champs de paiement reorganises. Correction du ZIP verrouille et progression du telechargement. Premiere sauvegarde : version 0.14.0 minimum obligatoire sur tous les postes. Fermez Facturia sur tous les postes avant installation.",
-  "installerUrl": "https://github.com/HOLDINGMGF/FacturiaUpdates/releases/download/v0.14.0/Setup-Facturia.exe",
+  "notes": "Facturia 0.15.0 : connecteur SUPER PDP, envoi et suivi des factures electroniques, synchronisation des achats et mise a jour de leurs statuts dans le registre. Recherche et filtres dans les achats et le registre. Sur base partagee, mettez tous les postes a jour avant le premier depot ou import de production.",
+  "installerUrl": "https://github.com/HOLDINGMGF/FacturiaUpdates/releases/download/v0.15.0/Setup-Facturia.exe",
   "packages": {
     "windows-x64": {
-      "url": "https://github.com/HOLDINGMGF/FacturiaUpdates/releases/download/v0.14.0/facturia-patch-windows-x64-0.14.0.zip",
-      "sha256": "c940b54c1549addb2e432d96bb325ba6d9ebdd8e8ec4351848d8f06fbf48de0b"
+      "url": "https://github.com/HOLDINGMGF/FacturiaUpdates/releases/download/v0.15.0/facturia-patch-windows-x64-0.15.0.zip",
+      "sha256": "cb37b7c3132816393d13e81d2b1fa36bf1886a793c835087882f17221fe612f9"
     },
     "macos-arm64": {
-      "url": "https://github.com/HOLDINGMGF/FacturiaUpdates/releases/download/v0.14.0/facturia-patch-macos-arm64-0.14.0.zip",
-      "sha256": "a2210987177e8bf1849a652d79437527097d6fcbc5a8fcd32ee95eeb29ebb2af"
+      "url": "https://github.com/HOLDINGMGF/FacturiaUpdates/releases/download/v0.15.0/facturia-patch-macos-arm64-0.15.0.zip",
+      "sha256": "1d13a72e756282b6c88be09370daa3177e11e0da1ab6bd4bf348affd5d7d1be0"
     }
   }
 }
