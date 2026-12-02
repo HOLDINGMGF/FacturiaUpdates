@@ -1,19 +1,19 @@
 {
-  "version": "0.90.1",
+  "version": "0.90.2",
   "minimumVersion": "0.9.0",
   "type": "patch",
   "url": "",
   "sha256": "",
-  "notes": "Facturia 0.90.1 : nouveau fond et bandeau, symbole sans texte, installateur modernise et boutons aux couleurs du logo. Les mises a jour lancees depuis cette version afficheront la progression du telechargement, puis celle de l'installation.",
-  "installerUrl": "https://github.com/HOLDINGMGF/FacturiaUpdates/releases/download/v0.90.1/Setup-Facturia.exe",
+  "notes": "Facturia 0.90.2 : recherche de mise a jour au demarrage, suivi du telechargement puis installation du patch dans deux fenetres assorties, et fond tres clair dans l'espace de travail. Le nouvel assistant s'affiche pour les mises a jour lancees depuis cette version.",
+  "installerUrl": "https://github.com/HOLDINGMGF/FacturiaUpdates/releases/download/v0.90.2/Setup-Facturia.exe",
   "packages": {
     "windows-x64": {
-      "url": "https://github.com/HOLDINGMGF/FacturiaUpdates/releases/download/v0.90.1/facturia-patch-windows-x64-0.90.1.zip",
-      "sha256": "57d6092147005789b817979d2c922f5c116c88d55c7993f8b7b73c248cbfc538"
+      "url": "https://github.com/HOLDINGMGF/FacturiaUpdates/releases/download/v0.90.2/facturia-patch-windows-x64-0.90.2.zip",
+      "sha256": "798398a3a4fe1f9046243c20e41a8f5ce8e3f13c95964aae6f7207b55be0a1fc"
     },
     "macos-arm64": {
-      "url": "https://github.com/HOLDINGMGF/FacturiaUpdates/releases/download/v0.90.1/facturia-patch-macos-arm64-0.90.1.zip",
-      "sha256": "bb02246dcb74e8717676fc34823f407df0f7fcf07467daa4a04d5fabb874e6f6"
+      "url": "https://github.com/HOLDINGMGF/FacturiaUpdates/releases/download/v0.90.2/facturia-patch-macos-arm64-0.90.2.zip",
+      "sha256": "30b0dcd844e37bc34acf078503a12639219d23695c0918d01e6edf3e0d8217ee"
     }
   }
 }
