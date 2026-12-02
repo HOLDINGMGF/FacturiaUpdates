@@ -1,19 +1,19 @@
 {
-  "version": "0.90.2",
+  "version": "0.91.0",
   "minimumVersion": "0.9.0",
   "type": "patch",
   "url": "",
   "sha256": "",
-  "notes": "Facturia 0.90.2 : recherche de mise a jour au demarrage, suivi du telechargement puis installation du patch dans deux fenetres assorties, et fond tres clair dans l'espace de travail. Le nouvel assistant s'affiche pour les mises a jour lancees depuis cette version.",
-  "installerUrl": "https://github.com/HOLDINGMGF/FacturiaUpdates/releases/download/v0.90.2/Setup-Facturia.exe",
+  "notes": "Facturia 0.91.0 : theme personnel dans Mon profil et connexion SUPER PDP partagee par societe dans la base chiffree. Mettez tous les postes a jour avant de cliquer sur Verifier et partager dans Parametres > Societe > Configuration SUPER PDP.",
+  "installerUrl": "https://github.com/HOLDINGMGF/FacturiaUpdates/releases/download/v0.91.0/Setup-Facturia.exe",
   "packages": {
     "windows-x64": {
-      "url": "https://github.com/HOLDINGMGF/FacturiaUpdates/releases/download/v0.90.2/facturia-patch-windows-x64-0.90.2.zip",
-      "sha256": "798398a3a4fe1f9046243c20e41a8f5ce8e3f13c95964aae6f7207b55be0a1fc"
+      "url": "https://github.com/HOLDINGMGF/FacturiaUpdates/releases/download/v0.91.0/facturia-patch-windows-x64-0.91.0.zip",
+      "sha256": "f30bb40885262a4058606873c5aa6b04720a5f0828ce4413eb0a1f08953afbd9"
     },
     "macos-arm64": {
-      "url": "https://github.com/HOLDINGMGF/FacturiaUpdates/releases/download/v0.90.2/facturia-patch-macos-arm64-0.90.2.zip",
-      "sha256": "30b0dcd844e37bc34acf078503a12639219d23695c0918d01e6edf3e0d8217ee"
+      "url": "https://github.com/HOLDINGMGF/FacturiaUpdates/releases/download/v0.91.0/facturia-patch-macos-arm64-0.91.0.zip",
+      "sha256": "a62d84ede68303bccfc5d571b2aa0829442928040807f34bdd800e362f7c3886"
     }
   }
 }
